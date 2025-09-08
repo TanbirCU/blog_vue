@@ -3,6 +3,9 @@
 namespace Database\Seeders;
 
 use Illuminate\Database\Seeder;
+use App\Models\User;
+use Illuminate\Support\Facades\Hash;
+use Faker\Factory as Faker;
 
 class UserTableSeeder extends Seeder
 {
@@ -13,7 +16,16 @@ class UserTableSeeder extends Seeder
      */
     public function run()
     {
-        \App\Models\User::factory(10)->create();
-        
+        $faker = Faker::create();
+
+        for ($i = 1; $i <= 10; $i++) {
+            User::create([
+                'name' => $faker->name(),
+                'email' => $faker->unique()->safeEmail(),
+                'password' => Hash::make('password'),
+            ]);
+        }
     }
 }
+
+  

@@ -3,6 +3,8 @@
 namespace Database\Seeders;
 
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Str;
+use Faker\Factory as Faker;
 
 class CategoryTableSeeder extends Seeder
 {
@@ -13,6 +15,13 @@ class CategoryTableSeeder extends Seeder
      */
     public function run()
     {
-        \App\Models\Category::factory(10)->create();
+        $faker = Faker::create();
+
+        for ($i = 1; $i <= 10; $i++) {
+            \App\Models\Category::create([
+                'name' => $faker->unique()->word(),
+                'slug' => Str::slug($faker->unique()->word()),
+            ]);
+        }
     }
 }
