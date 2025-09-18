@@ -13,4 +13,8 @@ class Category extends Model
         'slug',
         'status',
     ];
+    public function posts()
+    {
+        return $this->hasMany(Post::class)->select('id','title','content','status','user_id','category_id');
+    }
 }

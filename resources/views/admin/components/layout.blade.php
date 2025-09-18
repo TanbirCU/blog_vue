@@ -10,7 +10,7 @@
 </head>
 <body class="hold-transition sidebar-mini">
 <!-- Site wrapper -->
-<div class="wrapper">
+<div class="wrapper" id="app">
   <!-- Navbar -->
   <nav class="main-header navbar navbar-expand navbar-white navbar-light">
     <!-- Left navbar links -->
@@ -208,12 +208,12 @@
       <div class="container-fluid">
         <div class="row mb-2">
           <div class="col-sm-6">
-            <h1>Blank Page</h1>
+            <h1>Dashboard</h1>
           </div>
           <div class="col-sm-6">
             <ol class="breadcrumb float-sm-right">
               <li class="breadcrumb-item"><a href="#">Home</a></li>
-              <li class="breadcrumb-item active">Blank Page</li>
+              <li class="breadcrumb-item active">Dashboard</li>
             </ol>
           </div>
         </div>
@@ -222,8 +222,9 @@
 
     <!-- Main content -->
     <section class="content">
-
-      <!-- Default box -->
+      <home></home>
+      {{-- <example-component></example-component> --}}
+      {{-- <!-- Default box -->
       <div class="card">
         <div class="card-header">
           <h3 class="card-title">Title</h3>
@@ -246,7 +247,7 @@
         </div>
         <!-- /.card-footer-->
       </div>
-      <!-- /.card -->
+      <!-- /.card --> --}}
 
     </section>
     <!-- /.content -->

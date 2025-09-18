@@ -25,6 +25,7 @@
     },
     "dependencies": {
         "@fortawesome/fontawesome-free": "^7.0.0",
-        "admin-lte": "3.2"
+        "admin-lte": "3.2",
+        "vue-router": "^3.6.5"
     }
 }
